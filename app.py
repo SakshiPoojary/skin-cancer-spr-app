@@ -13,7 +13,7 @@ from spr_model import predict_user_spr, get_healthy_reference
 
 st.set_page_config(
     page_title="Skin Cancer Analysis",
-    page_icon="🔬",
+    page_icon="",
     layout="wide"
 )
 
@@ -219,7 +219,7 @@ st.markdown(
 # ============================================================
 
 st.markdown(
-    '<div class="main-title">🔬 Skin Cancer Analysis</div>',
+    '<div class="main-title">Skin Cancer Analysis</div>',
     unsafe_allow_html=True
 )
 
@@ -530,7 +530,7 @@ with col2:
 # ============================================================
 
 st.markdown(
-    '<div class="section-title">🩺 Lesion Characteristics</div>',
+    '<div class="section-title"> Lesion Characteristics</div>',
     unsafe_allow_html=True
 )
 
@@ -595,7 +595,7 @@ multiple_colors = (
 st.markdown("")
 
 analyze = st.button(
-    "🔍  RUN MULTIMODAL ANALYSIS",
+    " RUN MULTIMODAL ANALYSIS",
     type="primary",
     use_container_width=True
 )
@@ -627,7 +627,7 @@ if analyze:
 
     st.markdown(
         '<div class="section-title">'
-        '🧬 CNN Skin Image Analysis'
+        ' CNN Skin Image Analysis'
         '</div>',
         unsafe_allow_html=True
     )
@@ -843,7 +843,7 @@ if analyze:
 
     st.markdown(
         '<div class="section-title">'
-        '🔬 SPR Analysis'
+        'SPR Analysis'
         '</div>',
         unsafe_allow_html=True
     )
@@ -970,7 +970,7 @@ if analyze:
 
     st.markdown(
         '<div class="section-title">'
-        '📈 SPR Response Comparison'
+        'SPR Response Comparison'
         '</div>',
         unsafe_allow_html=True
     )
@@ -1185,7 +1185,7 @@ if analyze:
 
     st.markdown(
         '<div class="section-title">'
-        '🧬 + 🩺 + 🔬 Multimodal Fusion Result'
+        'Multimodal Fusion Result'
         '</div>',
         unsafe_allow_html=True
     )
@@ -1259,7 +1259,7 @@ if analyze:
 
     st.markdown(
         '<div class="section-title">'
-        '📊 Multimodal Contribution'
+        'Multimodal Contribution'
         '</div>',
         unsafe_allow_html=True
     )
@@ -1331,7 +1331,7 @@ if analyze:
 
     st.markdown(
         '<div class="section-title">'
-        '🎯 Final Multimodal Assessment'
+        'Final Multimodal Assessment'
         '</div>',
         unsafe_allow_html=True
     )
