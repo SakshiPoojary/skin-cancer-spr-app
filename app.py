@@ -433,7 +433,7 @@ col1, col2 = st.columns(
 with col1:
 
     st.markdown(
-        '<div class="card-title">🖼️ Skin Lesion Image</div>'
+        '<div class="card-title">Skin Lesion Image</div>'
         '<div class="card-text">Upload a clear image of the skin '
         'lesion for CNN-based analysis.</div>',
         unsafe_allow_html=True
@@ -501,7 +501,7 @@ with col1:
 with col2:
 
     st.markdown(
-        '<div class="card-title">🔬 Refractive Index</div>'
+        '<div class="card-title">Refractive Index</div>'
         '<div class="card-text">Enter the refractive index used as '
         'the sensing condition for the SPR analysis.</div>',
         unsafe_allow_html=True
