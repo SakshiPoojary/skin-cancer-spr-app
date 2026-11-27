@@ -791,7 +791,7 @@ if analyze:
 
     st.markdown(
         '<div class="section-title">'
-        '🩺 Lesion Feature Analysis'
+        'Lesion Feature Analysis'
         '</div>',
         unsafe_allow_html=True
     )
