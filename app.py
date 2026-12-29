@@ -326,7 +326,7 @@ def calculate_multimodal_score(
     cnn_malignant_probability,
     questionnaire_score,
     user_ri,
-    healthy_ri=1.35
+    healthy_ri=1.37
 ):
 
     min_ri = 1.33
@@ -521,7 +521,7 @@ with col2:
     )
 
     st.caption(
-        "Healthy reference RI = 1.35"
+        "Healthy reference RI = 1.37"
     )
 
 
